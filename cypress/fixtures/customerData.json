@@ -1,0 +1,17 @@
+{
+    "isBusiness": false,
+    "firstName": "John",
+    "lastName": "Doe",
+    "mobileNumber": "0211234567",
+    "phoneNumber": "095551234",
+    "email": "john.doe@example.com",
+    "accountNumber": "ACC123456",
+    "preferredContact": {
+        "any": true,
+        "phone": true,
+        "email": false,
+        "sms": true,
+        "postalMail": false
+    },
+    "optOutMarketing": false
+}
